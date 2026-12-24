@@ -28,11 +28,11 @@ and cybersecurity analysts.
 - VMware Workstation
 - GitHub
 
-## Planned Scripts
+## Script Catalog
 
 | Script | Description | Status |
 |---|---|---|
-| SystemHealth.ps1 | Collect system information and uptime | Planned |
+|[SystemHealth.ps1](scripts/SystemHealth.ps1) | Collect system information and uptime | Tested |
 | NetworkDiagnostics.ps1 | Diagnose network and DNS connectivity | Planned |
 | EventLogAnalysis.ps1 | Identify system errors and warnings | Planned |
 | FailedLoginAudit.ps1 | Review failed authentication attempts | Planned |
