@@ -39,13 +39,16 @@ and cybersecurity analysts.
 | LocalAdminAudit.ps1 | Identify local administrator accounts | Planned |
 | StartupAudit.ps1 | Review configured startup programs | Planned |
 
-## Testing Environment
+## Testing and Validation
 
-Scripts will be developed and tested in a controlled personal
-or virtual Windows environment.
+Scripts are developed and tested in a controlled personal
+or virtual Windows environment to verify functionality
+and document results.
 
 No production systems, confidential organizational information,
 or real user credentials will be used in this project.
+
+[View Testing Evidence](screenshots/README.md)
 
 ## Skills Demonstrated
 
